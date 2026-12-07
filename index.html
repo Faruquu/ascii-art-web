@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>Document</title>
+</head>
+<body>
+    <form action="/ascii-art" method="post">
+    <h1>Ascii Art Web</h1>
+    <!-- <input name="text" type="text" placeholder="Input Anything..."><br> -->
+    <textarea name="text"></textarea><br>
+    <select name="banner" id="">
+         <option value="standard">Standard</option>
+        <option value="thinkertoy">Thinkertoy</option>
+        <option value="shadow">Shadow</option>
+        <option value="random">Random</option>
+
+    </select>
+    <button>Submit</button>
+    </form>
+
+    <pre>{{.Art}}</pre>
+    <p>{{.Error}}</p>
+</body>
+</html>
